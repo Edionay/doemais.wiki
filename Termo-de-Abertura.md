@@ -56,10 +56,10 @@ Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.x
 |--------------|-----------------------------------------------------|-----------------|
 | Iniciação    | Aprovação do tema do projeto                        | 08/10/2018      |
 | Planejamento | Aprovação do Termo de Abertura do Projeto           | 15/10/2018      |
-| Sprint 1     | Entrega das primeiras versões do BMG, VPD e Certics |  22/10/2018     |
-| Sprint 2     | Entrega da iteração seguinte do BMG, VPD e Certics  | 05/11/2018      |
-| Sprint 3     | Entrega da iteração seguinte do BMG, VPD e Certics  | 19/11/2018      |
-| Sprint Final | Entrega da versão final do projeto                  |  03/12/2018     |
+| Entrega Parcial 1     | Entrega da primeiraa versão do BMG, VPD e Certics |  22/10/2018     |
+| Entrega Parcial 2     | Entrega da iteração seguinte do BMG, VPD e Certics  | 05/11/2018      |
+| Entrega Parcial 3     | Entrega da iteração seguinte do BMG, VPD e Certics  | 19/11/2018      |
+| Entrega Final | Entrega da versão final do projeto                  |  03/12/2018     |
 | Apresentação | Apresentação da versão final do projeto             | 03 e 10/12/2018 |
 
 # Planejamento
