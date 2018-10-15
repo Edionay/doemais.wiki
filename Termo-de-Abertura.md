@@ -1,15 +1,15 @@
 # Sumário
-1. Objetivos deste documento    1
-2. Situação atual e justificativa do projeto    1
-3. Objetivos SMART e critérios de sucesso do projeto    1
-4. Estrutura Analítica do Projeto – Fases e principais entregas    2
-5. Principais requisitos das principais entregas/produtos    2
-6. Marcos    2
-7. Partes interessadas do projeto    2
-8. Restrições    3
-9. Premissas    3
-10. Riscos    3
-11. Orçamento do Projeto    3
+[1. Objetivos deste documento](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#objetivos-deste-documento)  
+[2. Situação atual e justificativa do projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#situa%C3%A7%C3%A3o-atual-e-justificativa-do-projeto) 
+[3. Objetivos SMART e critérios de sucesso do projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#objetivos-smart-e-crit%C3%A9rios-de-sucesso-do-projeto)  
+[4. Estrutura Analítica do Projeto - Fases e principais entregas](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#estrutura-anal%C3%ADtica-do-projeto--fases-e-principais-entregas)  
+[5. Principais requisitos das principais entregas/produtos](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#principais-requisitos-das-principais-entregasprodutos)  
+[6. Marcos](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#marcos)  
+[7. Partes interessadas do projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#partes-interessadas-do-projeto)  
+[8. Restrições](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#restri%C3%A7%C3%B5es)  
+[9. Premissas](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#premissas)
+[10. Riscos](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#riscos)  
+[11. Orçamento do Projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#or%C3%A7amento-do-projeto)  
 
 # Objetivos deste documento
 [Descreva o motivo pelo qual esse documento será usado]
@@ -61,31 +61,9 @@ Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.x
 | Entrega Parcial 3     | Entrega da iteração seguinte do BMG, VPD e Certics  | 19/11/2018      |
 | Entrega Final | Entrega da versão final do projeto                  |  03/12/2018     |
 | Apresentação | Apresentação da versão final do projeto             | 03 e 10/12/2018 |
+  
 
-# Planejamento
-Plano de Gerenciamento de Projetos Aprovado
-
-Linhas de Base de Custos, Prazo e Escopos Salvas
-
-
-Execução, Monitoramento e Controle
-Entrega validada
-
-
-Encerramento
-Projeto Entregue e Encerrado
-
-Contrato Encerrado
-
-Transição do Projeto para Operação concluída
-
-]
-
-Fase
-
-# Marcos
-Previsão
-Partes interessadas do projeto
+# Partes interessadas do projeto  
 [Defina nomes, responsabilidades e nível de autoridade das principais partes interessadas do projeto]
 [
 Ex.1 (Recomendado):
