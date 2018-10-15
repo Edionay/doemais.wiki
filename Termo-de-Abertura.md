@@ -71,22 +71,13 @@ Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.x
   
 
 # Partes interessadas do projeto  
-[Defina nomes, responsabilidades e nível de autoridade das principais partes interessadas do projeto]
-[
-Ex.1 (Recomendado):
-Veja documento de Registro das partes interessadas em anexo.
-Ex.2 (Inclua mais colunas que achar importante, veja o modelo acima para selecionar as colunas mais importantes para o seu projeto): 
-A tabela abaixo relaciona as principais partes interessadas do projeto:
-Empresa
-Participante
-Função
-
-
-
-
-
-
-]
+| Parte Interessada |           Função           |                                                             Principais Responsabilidades |
+|-------------------|:--------------------------:|-----------------------------------------------------------------------------------------:|
+| Edionay Aguiar    |     Gerente do Projeto     |         Supervisão do projeto, guiar as atividades da equipe, avaliar trabalho da equipe |
+| Cauã Pessoa       | ?Analista de Documentação? |                             Desenvolvimento das documentações necessárias para o projeto |
+| João Lucas        |             ??             |                                                                                          |
+| Affonso           | ??                         |                                                                                          |
+| Adriana Silveira  | Patrocinadora              | Avaliar o andamento do projeto e os resultados produzidos, aprovar os resultados gerados |
 
 # Restrições
 [Relacione as restrições do projeto, ou seja, limitação aplicável ao projeto, a qual afetará seu desempenho. Limitações reais: orçamento, recursos, tempo de alocação, ... Ex.: Orçamento de R$1.500.000,00]
