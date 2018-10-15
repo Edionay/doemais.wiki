@@ -33,19 +33,26 @@ Objetivo SMART 1; ....
 ]
 
 # Estrutura Analítica do Projeto – Fases e principais entregas
-[Inclua uma versão inicial da Estrutura Analítica do Projeto (EAP) com as fases do projeto e suas principais entregas. ]
-[Exemplo:
-Fase 1
-Entrega 1.1
-Pacote de trabalho 1.1.1
-...
-Entrega 1.2
-...
-Fase 2
-Entrega 2.1
-...
-...
-]
+1. Iniciação e Planejamento  
+1.1. Entrega 1: Termo de Abertura do Projeto  
+2. Iteração 1:  
+2.1. Entrega 1: BMG parcial  
+2.2. Entrega 2: VPD parcial  
+2.3. Entrega 3: Primeira iteração do sistema  
+3. Iteração 2:  
+3.1. Entrega 1: BMG parcial  
+3.2. Entrega 2: VPD parcial  
+3.3. Entrega 3: Segunda iteração do sistema  
+4. Iteração 3:  
+4.1. Entrega 1: BMG parcial  
+4.2. Entrega 2: VPD parcial  
+4.3. Entrega 3: Terceira iteração do sistema  
+5. Entrega final:  
+5.1. Entrega 1: BMG final  
+5.2. Entrega 2: VPD final  
+5.3. Entrega 3: Versão final do sistema  
+5.4. Entrega 4: Documento evidenciando a implementação do Certics no projeto  
+6. Apresentação do projeto  
 
 # Principais requisitos das principais entregas/produtos
 [Documente os principais requisitos dos produtos/entregas a serem atendidos identificados na EAP acima. 
@@ -56,10 +63,10 @@ Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.x
 |--------------|-----------------------------------------------------|-----------------|
 | Iniciação    | Aprovação do tema do projeto                        | 08/10/2018      |
 | Planejamento | Aprovação do Termo de Abertura do Projeto           | 15/10/2018      |
-| Entrega Parcial 1     | Entrega da primeiraa versão do BMG, VPD e Certics |  22/10/2018     |
-| Entrega Parcial 2     | Entrega da iteração seguinte do BMG, VPD e Certics  | 05/11/2018      |
-| Entrega Parcial 3     | Entrega da iteração seguinte do BMG, VPD e Certics  | 19/11/2018      |
-| Entrega Final | Entrega da versão final do projeto                  |  03/12/2018     |
+| Entrega Parcial 1     | Entrega da primeira versão do BMG, VPD e do sistema |  22/10/2018     |
+| Entrega Parcial 2     | Entrega da iteração seguinte do BMG, VPD e do sistema  | 05/11/2018      |
+| Entrega Parcial 3     | Entrega da iteração seguinte do BMG, VPD e do sistema  | 19/11/2018      |
+| Entrega Final | Entrega da versão final do sistema, BMG, VPD e documento evidenciando a implementação dos resultados Certics            |  03/12/2018     |
 | Apresentação | Apresentação da versão final do projeto             | 03 e 10/12/2018 |
   
 
