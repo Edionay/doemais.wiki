@@ -88,7 +88,11 @@ Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.x
 
 
 # Riscos
-[Descreva os principais riscos do projeto. ]
+| Condição                                                                                                                                | Consequência                                                                                                | Probabilidade | Impacto |
+|-----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|:-------------:|--------:|
+| membros podem ter pouca competência (experiência, conhecimento e habilidades) em Engenharia de Software                                 | pode haver dificuldades técnicas em relação ao uso de processos, métodos e ferramentas de software;         |     Média     |    Alto |
+| membros podem ter pouco comprometimento com o projeto em função de diversas atividades concorrentes que realizam em sua vida acadêmica. | pode haver falta de tempo para realizar os trabalhos do projeto;                                            |      Alta     |    Alto |
+| membros podem sair do projeto, por abandono ou cancelamento da disciplina.                                                              | pode haver diminuição da capacidade de trabalho da equipe; perda de conhecimento importante para o projeto; |     Baixa     |    Alto |
 
 
 # Orçamento do Projeto
