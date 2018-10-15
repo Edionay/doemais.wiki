@@ -52,13 +52,15 @@ Entrega 2.1
 Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.xlsx em anexo. ]
 
 # Marcos
-[Relacione os principais marcos do projeto. Marcos são os momentos mais importantes do projeto, quando se conclui as fases ou entregas principais.]
-[Exemplo com os grupos de processos baseado na metodologia otimizada:
-Fase ou Grupo de Processos
-Marcos
-Previsão
-Iniciação
-Projeto Aprovado
+| Fase         | Marcos                                              | Previsão        |
+|--------------|-----------------------------------------------------|-----------------|
+| Iniciação    | Aprovação do tema do projeto                        | 08/10/2018      |
+| Planejamento | Aprovação do Termo de Abertura do Projeto           | 15/10/2018      |
+| Sprint 1     | Entrega das primeiras versões do BMG, VPD e Certics |  22/10/2018     |
+| Sprint 2     | Entrega da iteração seguinte do BMG, VPD e Certics  | 05/11/2018      |
+| Sprint 3     | Entrega da iteração seguinte do BMG, VPD e Certics  | 19/11/2018      |
+| Sprint Final | Entrega da versão final do projeto                  |  03/12/2018     |
+| Apresentação | Apresentação da versão final do projeto             | 03 e 10/12/2018 |
 
 # Planejamento
 Plano de Gerenciamento de Projetos Aprovado
