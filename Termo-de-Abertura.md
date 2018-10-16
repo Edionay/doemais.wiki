@@ -67,11 +67,17 @@ Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.x
 # Restrições
 
 
-[Relacione as restrições do projeto, ou seja, limitação aplicável ao projeto, a qual afetará seu desempenho. Limitações reais: orçamento, recursos, tempo de alocação, ... Ex.: Orçamento de R$1.500.000,00]
+* Os custos do projeto devem ser nulos.
+* A equipe deve ter somente 4 integrantes;
+* Servidores e bancos-de-dados devem ser serviços gratuitos.
+
 
 
 # Premissas
-[Relacione as premissas do projeto, ou seja, fatores considerados verdadeiros sem prova para fins de planejamento. Ex.: Disponibilidade de 50% do tempo do cliente durante os testes]
+
+
+* Disponibilidade de cada membro por no mínimo 4 horas por semana para participação no projeto;* 
+* Haverá tempo suficiente para a realização de todas as tarefas;
 
 
 # Riscos
@@ -83,7 +89,8 @@ Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.x
 
 
 # Orçamento do Projeto
-[Estimativa preliminar dos custos do projeto representada pelo orçamento ou pelo fluxo de caixa com suas principais entradas e saídas financeiras. Base para a aprovação financeira do projeto e da formação da linha de base dos custos]
+
+Por se tratar de um projeto de cunho social e grátis, o orçamento do projeto não é bem definido, sendo esperado que não existam grandes custos para a realização do projeto;
 
 Aprovações
 Participante
