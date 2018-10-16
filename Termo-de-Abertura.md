@@ -20,6 +20,10 @@ Autorizar o início do projeto, atribuir principais responsáveis e documentar r
 
 
 # Objetivos SMART e critérios de sucesso do projeto
+
+O projeto será considerado um sucesso se produzir os produtos, serviços ou resultados esperados em conformidade com seus requisitos, respeitar as restrições e cumprir o cronograma de execução e principalmente atender os objetivos abaixo:
+
+
 [Futuro, onde quer chegar. Descreva os benefícios esperados detalhando de forma clara objetivos SMART e critérios de sucesso relacionados.
 SMART: Specific: Específico, Measurable: Indicador e meta, Assignable: Quem, Realistic: realístico, Time-related: Quando ]
 [Exemplo1:
