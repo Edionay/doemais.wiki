@@ -1,40 +1,21 @@
 # Sumário
-[1. Objetivos deste documento](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#objetivos-deste-documento)  
-[2. Situação atual e justificativa do projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#situa%C3%A7%C3%A3o-atual-e-justificativa-do-projeto)  
-[3. Objetivos SMART e critérios de sucesso do projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#objetivos-smart-e-crit%C3%A9rios-de-sucesso-do-projeto)  
-[4. Estrutura Analítica do Projeto - Fases e principais entregas](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#estrutura-anal%C3%ADtica-do-projeto--fases-e-principais-entregas)  
-[5. Principais requisitos das principais entregas/produtos](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#principais-requisitos-das-principais-entregasprodutos)  
-[6. Marcos](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#marcos)  
-[7. Partes interessadas do projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#partes-interessadas-do-projeto)  
-[8. Restrições](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#restri%C3%A7%C3%B5es)  
-[9. Premissas](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#premissas)  
-[10. Riscos](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#riscos)  
-[11. Orçamento do Projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#or%C3%A7amento-do-projeto)  
+[Objetivos deste documento](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#objetivos-deste-documento)  
+[Situação atual e justificativa do projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#situa%C3%A7%C3%A3o-atual-e-justificativa-do-projeto)  
+[Estrutura Analítica do Projeto - Fases e principais entregas](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#estrutura-anal%C3%ADtica-do-projeto--fases-e-principais-entregas)  
+[Principais requisitos das principais entregas/produtos](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#principais-requisitos-das-principais-entregasprodutos)  
+[Marcos](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#marcos)  
+[Partes interessadas do projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#partes-interessadas-do-projeto)  
+[Restrições](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#restri%C3%A7%C3%B5es)  
+[Premissas](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#premissas)  
+[Riscos](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#riscos)  
+[Orçamento do Projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#or%C3%A7amento-do-projeto)  
 
 # Objetivos deste documento
-[Descreva o motivo pelo qual esse documento será usado]
 Autorizar o início do projeto, atribuir principais responsáveis e documentar requisitos iniciais, principais entregas, premissas e restrições.
 
 # Situação atual e justificativa do projeto
-[Passado, onde está. Descreva a situação atual e o que motivou a realização do projeto. ]
+Em um mundo onde conexões são cada vez mais necessárias e vitais, este software vem com o intuito de conectar instituições e pessoas para um compartilhamento mais efetivo de doações.
 
-
-# Objetivos SMART e critérios de sucesso do projeto
-
-O projeto será considerado um sucesso se produzir os produtos, serviços ou resultados esperados em conformidade com seus requisitos, respeitar as restrições e cumprir o cronograma de execução e principalmente atender os objetivos abaixo:
-
-
-[Futuro, onde quer chegar. Descreva os benefícios esperados detalhando de forma clara objetivos SMART e critérios de sucesso relacionados.
-SMART: Specific: Específico, Measurable: Indicador e meta, Assignable: Quem, Realistic: realístico, Time-related: Quando ]
-[Exemplo1:
-O projeto será considerado um sucesso se atender a todos os critérios de aceitação das entregas, respeitar as restrições e cumprir o cronograma de execução.
-As restrições e os critérios de aceitação das entregas estão detalhados abaixo.
-O cronograma de execução é um anexo do plano de gerenciamento do projeto.
-]
- [Exemplo2:
-O projeto será considerado um sucesso se atender a todos os critérios de aceitação das entregas, respeitar as restrições e cumprir o cronograma de execução e principalmente atender os objetivos abaixo:
-Objetivo SMART 1; ....
-]
 
 # Estrutura Analítica do Projeto – Fases e principais entregas
 1. Iniciação e Planejamento  
