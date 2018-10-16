@@ -77,13 +77,15 @@ Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.x
 # Partes interessadas do projeto  
 | Parte Interessada |           Função           |                                                             Principais Responsabilidades |
 |-------------------|:--------------------------:|-----------------------------------------------------------------------------------------:|
-| Edionay Aguiar    |     Gerente do Projeto     |         Supervisão do projeto, guiar as atividades da equipe, avaliar trabalho da equipe |
-| Cauã Pessoa       | ?Analista de Documentação? |                             Desenvolvimento das documentações necessárias para o projeto |
-| João Lucas        |             ??             |                                                                                          |
-| Affonso           | ??                         |                                                                                          |
+| Edionay Aguiar    |     Gerente do Projeto e Desenvolvedor     |         Supervisão do projeto, guiar as atividades da equipe, avaliar trabalho da equipe |
+| Cauã Pessoa       | Gerente de Configuração e Analista de Documentação |                             Gerência de Configuração e Desenvolvimento das documentações necessárias para o projeto |
+| João Lucas        |             Desenvolvedor e Qualidade             |                                                                                          |
+| Affonso           | Desenvolvedor |                                                                                          |
 | Adriana Silveira  | Patrocinadora              | Avaliar o andamento do projeto e os resultados produzidos, aprovar os resultados gerados |
 
 # Restrições
+
+
 [Relacione as restrições do projeto, ou seja, limitação aplicável ao projeto, a qual afetará seu desempenho. Limitações reais: orçamento, recursos, tempo de alocação, ... Ex.: Orçamento de R$1.500.000,00]
 
 
@@ -102,15 +104,11 @@ Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.x
 # Orçamento do Projeto
 [Estimativa preliminar dos custos do projeto representada pelo orçamento ou pelo fluxo de caixa com suas principais entradas e saídas financeiras. Base para a aprovação financeira do projeto e da formação da linha de base dos custos]
 
-
-
 Aprovações
 Participante
 Assinatura
 Data
 Patrocinador do Projeto
-
-
 
 
 Gerente do Projeto
