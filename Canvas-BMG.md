@@ -1,0 +1,1 @@
+![Canvas BMG]( https://raw.githubusercontent.com/Edionay/doemais/master/docs/Business%20Model%20Canvas.jpg )
