@@ -44,15 +44,15 @@ Em um mundo onde conexões são cada vez mais necessárias e vitais, este softwa
 Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.xlsx em anexo. ]
 
 # Cronograma
-| Fase         | Atividade                                              | Previsão        |
-|--------------|-----------------------------------------------------|-----------------|
-| Iniciação    | Aprovação do tema do projeto                        | 08/10/2018      |
-| Planejamento | Aprovação do Termo de Abertura do Projeto           | 15/10/2018      |
-| Entrega Parcial 1     | Entrega da primeira versão do BMG, VPD e do sistema |  22/10/2018     |
-| Entrega Parcial 2     | Entrega da iteração seguinte do BMG, VPD e do sistema  | 05/11/2018      |
-| Entrega Parcial 3     | Entrega da iteração seguinte do BMG, VPD e do sistema  | 19/11/2018      |
-| Entrega Final | Entrega da versão final do sistema, BMG, VPD e documento evidenciando a implementação dos resultados Certics            |  03/12/2018     |
-| Apresentação | Apresentação da versão final do projeto             | 03 e 10/12/2018 |
+| Atividade                                              | Previsão        |
+|-----------------------------------------------------|-----------------|
+| Aprovação do tema do projeto                        | 08/10/2018      |
+| Aprovação do Termo de Abertura do Projeto           | 15/10/2018      |
+| Entrega da primeira versão do BMG, VPD |  22/10/2018     |
+| Criação dos mockups e wireframes das telas do app  | 24/10/2018      |
+| Criação do banco de dados Firebase para a aplicação | 28/11/2018      |
+| Entrega da versão final do sistema, BMG, VPD e documento evidenciando a implementação dos resultados Certics            |  03/12/2018     |
+| Apresentação da versão final do projeto             | 03 e 10/12/2018 |
   
 
 # Partes interessadas do projeto  
