@@ -43,8 +43,8 @@ Em um mundo onde conexões são cada vez mais necessárias e vitais, este softwa
 [Documente os principais requisitos dos produtos/entregas a serem atendidos identificados na EAP acima. 
 Ex.: Veja detalhe dos requisitos na planilha Dicionário da EAP com requisitos.xlsx em anexo. ]
 
-# Marcos
-| Fase         | Marcos                                              | Previsão        |
+# Cronograma
+| Fase         | Atividade                                              | Previsão        |
 |--------------|-----------------------------------------------------|-----------------|
 | Iniciação    | Aprovação do tema do projeto                        | 08/10/2018      |
 | Planejamento | Aprovação do Termo de Abertura do Projeto           | 15/10/2018      |
