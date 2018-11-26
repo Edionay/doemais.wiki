@@ -1,4 +1,4 @@
-![Arquitetura Mobile MVVC](doemais/docs/MVC.png)  
+![Arquitetura Mobile MVC](https://github.com/Edionay/doemais/blob/master/docs/MVC.png)  
 
 A arquitetura MVC( Model-View-Controller) foi escolhida pelas suas caracteristicas de ser:   
 * Fácil de usar. 
