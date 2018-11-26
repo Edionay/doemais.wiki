@@ -7,7 +7,7 @@ Essa página te o objetivo de apresentar os resultados esperados para cada neces
 * DES1. Competência sobre a Arquitetura: [Documento de Arquitetura](https://github.com/Edionay/doemais/wiki/Arquitetura)
 * DES2. Competência sobre Requisitos: [Histórias de Usuário](https://github.com/Edionay/doemais/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio)
 * DES3. Fases e Disciplinas Compatíveis com o Software: [Cronograma do Projeto](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#cronograma)
-* DES4. Papéis e Pessoas Identificados: [Partes interessadas] (https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#partes-interessadas-do-projeto)
+* DES4. Papéis e Pessoas Identificados: [Partes interessadas](https://github.com/Edionay/doemais/wiki/Termo-de-Abertura#partes-interessadas-do-projeto)
 * DES5. Dados Técnicos Relevantes Documentados: [Histórias de Usuário](https://github.com/Edionay/doemais/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio) e [Documento de Arquitetura](https://github.com/Edionay/doemais/wiki/Arquitetura)
 * DES6. Competência para Suporte e Evolução do Software: [Histórico de commits do respositório do projeto](https://github.com/Edionay/doemais/commits/master)
 
