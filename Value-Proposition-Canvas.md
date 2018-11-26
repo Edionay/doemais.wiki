@@ -1,0 +1,1 @@
+![alt text](https://github.com/Edionay/doemais/blob/master/docs/VPD.png "Value Proposition Canvas")
