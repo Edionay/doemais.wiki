@@ -2,7 +2,7 @@ Bem-vindo a página inicial do DoeMais!
 
 Essa página te o objetivo de apresentar os resultados esperados para cada necessidade do Certics e em seguida, links ou especificações dos artefatos desse projeto que os satisfazem:
 
-### Desenvolvimento Tecnológico
+### Desenvolvimento Tecnológico (DES)
 
 * DES1. Competência sobre a Arquitetura: [Documento de Arquitetura](https://github.com/Edionay/doemais/wiki/Arquitetura)
 * DES2. Competência sobre Requisitos: [Histórias de Usuário](https://github.com/Edionay/doemais/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio)
