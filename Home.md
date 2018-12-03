@@ -13,9 +13,9 @@ Essa página te o objetivo de apresentar os resultados esperados para cada neces
 
 ### Gestão de Tecnologia (TEC)
 * TEC1. Utilização de Resultados de Pesquisa e Desenvolvimento Tecnológico: 
-* TEC2. Apropriação das Tecnologias Relevantes Utilizadas no Software: Documentações relacionadas à tecnologias relevantes são a [Documentação Java](https://www.oracle.com/technetwork/java/javase/documentation/api-jsp-136079.html) e [Documentação Android](https://developer.android.com/docs/)
-* TEC3. Introdução de Inovações Tecnológicas: 
-* TEC4. Capacidade Decisória nas Tecnologias Relevantes do Software: 
+* TEC2. Apropriação das Tecnologias Relevantes Utilizadas no Software: [Gestão de Tecnologia (TEC 2)](https://github.com/Edionay/doemais/wiki/Gest%C3%A3o-de-Tecnologia-(TEC)#tec2-apropria%C3%A7%C3%A3o-das-tecnologias-relevantes-utilizadas-no-software)
+* TEC3. Introdução de Inovações Tecnológicas: [Gestão de Tecnologia (TEC 3)](https://github.com/Edionay/doemais/wiki/Gest%C3%A3o-de-Tecnologia-(TEC)#tec3-introdu%C3%A7%C3%A3o-de-inova%C3%A7%C3%B5es-tecnol%C3%B3gicas)
+* TEC4. Capacidade Decisória nas Tecnologias Relevantes do Software: [Gestão de Tecnologia (TEC 4)](https://github.com/Edionay/doemais/wiki/Gest%C3%A3o-de-Tecnologia-(TEC)#tec4-capacidade-decis%C3%B3ria-nas-tecnologias-relevantes-do-software)
 
 ### Gestão de Negócios (GNE)
 * GNE1. Ações de Monitoramento do Mercado: [Software com objetivo próximo ao nosso](https://partakethebread.com/)
