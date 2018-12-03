@@ -23,6 +23,6 @@ Essa página te o objetivo de apresentar os resultados esperados para cada neces
 * GNE3. Evolução do Negócio Relacionado ao Software: 
 
 ### Melhoria Contínua (MEC)
-* MEC1. Contratação, Treinamento e Incentivo aos Profissionais Qualificados: [Melhoria Contínua (MEC 1)](https://github.com/Edionay/doemais/wiki/Melhoria-Cont%C3%ADnua-(MEC))
-* MEC2. Disseminação do Conhecimento Relacionado ao Software: [Melhoria Contínua (MEC 2)](https://github.com/Edionay/doemais/wiki/Melhoria-Cont%C3%ADnua-(MEC))
-* MEC3. Ações de Melhorias nos Processos: [Melhoria Contínua (MEC 3)](https://github.com/Edionay/doemais/wiki/Melhoria-Cont%C3%ADnua-(MEC))
+* MEC1. Contratação, Treinamento e Incentivo aos Profissionais Qualificados: [Melhoria Contínua (MEC 1)](https://github.com/Edionay/doemais/wiki/Melhoria-Cont%C3%ADnua-(MEC)#mec1-contrata%C3%A7%C3%A3o-treinamento-e-incentivo-dos-profissionais-qualificados)
+* MEC2. Disseminação do Conhecimento Relacionado ao Software: [Melhoria Contínua (MEC 2)](https://github.com/Edionay/doemais/wiki/Melhoria-Cont%C3%ADnua-(MEC)#mec2-dissemina%C3%A7%C3%A3o-do-conhecimento-relacionado-ao-software)
+* MEC3. Ações de Melhorias nos Processos: [Melhoria Contínua (MEC 3)](https://github.com/Edionay/doemais/wiki/Melhoria-Cont%C3%ADnua-(MEC)#mec3-a%C3%A7%C3%B5es-de-melhorias-nos-processos)
