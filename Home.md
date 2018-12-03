@@ -13,7 +13,7 @@ Essa página te o objetivo de apresentar os resultados esperados para cada neces
 
 ### Gestão de Tecnologia (TEC)
 * TEC1. Utilização de Resultados de Pesquisa e Desenvolvimento Tecnológico: 
-* TEC2. Apropriação das Tecnologias Relevantes Utilizadas no Software: 
+* TEC2. Apropriação das Tecnologias Relevantes Utilizadas no Software: Documentações relacionadas à tecnologias relevantes são a [Documentação Java](https://www.oracle.com/technetwork/java/javase/documentation/api-jsp-136079.html) e [Documentação Android](https://developer.android.com/docs/)
 * TEC3. Introdução de Inovações Tecnológicas: 
 * TEC4. Capacidade Decisória nas Tecnologias Relevantes do Software: 
 
