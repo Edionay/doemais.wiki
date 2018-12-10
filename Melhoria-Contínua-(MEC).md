@@ -2,7 +2,7 @@
 
 Foi-se criado um plano de capacitação profissional para os membros da Unidade Organizacional com propostas de treinamento relacionado ao software e realização de treinamento ao longo do projeto a partir de cursos de Kotlin e Android na plataforma Udemy.
 
-O objetivo era refinar os conhecimentos da UO na nova tecnologia para assim poder aplicá-los no projeto futuramente como proposto. [Aqui](https://i.imgur.com/cSWrLCR.jpg) encontra-se o recibo do curso de Kotlin. 
+O objetivo era refinar os conhecimentos da UO na nova tecnologia para assim poder aplicá-los no projeto futuramente como proposto. [Aqui](https://i.imgur.com/cSWrLCR.jpg) encontra-se o recibo do curso de Kotlin.
 
 ## MEC.2. Disseminação do Conhecimento Relacionado ao Software:
 
@@ -10,14 +10,10 @@ A disseminação do conhecimento é realizada através da Wiki do repositório o
 
 ## MEC.3. Ações de Melhorias nos Processos:
 
-Foram percebidas muitas melhorias durante a execução das atividades tecnológicas e de negócios relacionadas ao software tais como:
+O processo inicial do projeto pode ser encontrado [aqui](https://github.com/Edionay/doemais/blob/master/docs/ProcessoBPMN_ver1.png)
 
-* Melhor trabalho em equipe;
-* Melhor distribuição de conhecimentos entre os membros;
-* Realização de treinamento durante o projeto;
-* Uma maior familiaridade com uma nova tecnologia (Kotlin);
-* Maior facilidade no desenvolvimento Android;
+Foram realizadas alterações no processo para se acomodar a quantidade de tempo disponível dos envolvidos e simplificar o processo. O atual processo pode ser encontrado [aqui](https://github.com/Edionay/doemais/blob/master/docs/ProcessoBPMN.jpg)
+As alterações se resumem a remoção de TDD do projeto, tendo em vista o tempo disponível para a realização do mesmo.
 
-Processos documentados para a execução das atividades tecnológicas e de negócios, relacionadas ao software também podem ser encontrados no [Documento de Arquitetura](https://github.com/Edionay/doemais/wiki/Arquitetura) ,no [Value Proposition Canvas](https://github.com/Edionay/doemais/wiki/Value-Proposition-Canvas) e ainda nas [Histórias de Usuário](https://github.com/Edionay/doemais/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio).
 
 
