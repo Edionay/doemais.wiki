@@ -12,7 +12,7 @@ Essa página te o objetivo de apresentar os resultados esperados para cada neces
 * DES6. Competência para Suporte e Evolução do Software: [Histórico de commits do respositório do projeto](https://github.com/Edionay/doemais/commits/master)
 
 ### Gestão de Tecnologia (TEC)
-* TEC1. Utilização de Resultados de Pesquisa e Desenvolvimento Tecnológico: 
+* TEC1. Utilização de Resultados de Pesquisa e Desenvolvimento Tecnológico: [Gestão de Tecnologia (TEC1)](https://github.com/Edionay/doemais/wiki/Gest%C3%A3o-de-Tecnologia-(TEC)#tec1-utiliza%C3%A7%C3%A3o-de-resultados-de-pesquisa-e-desenvolvimento-tecnol%C3%B3gico)
 * TEC2. Apropriação das Tecnologias Relevantes Utilizadas no Software: [Gestão de Tecnologia (TEC 2)](https://github.com/Edionay/doemais/wiki/Gest%C3%A3o-de-Tecnologia-(TEC)#tec2-apropria%C3%A7%C3%A3o-das-tecnologias-relevantes-utilizadas-no-software)
 * TEC3. Introdução de Inovações Tecnológicas: [Gestão de Tecnologia (TEC 3)](https://github.com/Edionay/doemais/wiki/Gest%C3%A3o-de-Tecnologia-(TEC)#tec3-introdu%C3%A7%C3%A3o-de-inova%C3%A7%C3%B5es-tecnol%C3%B3gicas)
 * TEC4. Capacidade Decisória nas Tecnologias Relevantes do Software: [Gestão de Tecnologia (TEC 4)](https://github.com/Edionay/doemais/wiki/Gest%C3%A3o-de-Tecnologia-(TEC)#tec4-capacidade-decis%C3%B3ria-nas-tecnologias-relevantes-do-software)
