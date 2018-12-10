@@ -109,3 +109,7 @@ O sistema deverá mostrar o resultado de uma busca realizada por um usuário em 
 O sistema deverá ter uma alta disponibilidade para minimizar o tempo fora de funcionamento. O ideal é cerca de 80%.
 
 ## Regras de Negócio
+
+### RN01 - Não se aplica
+
+**Prioridade: Não se aplica**
