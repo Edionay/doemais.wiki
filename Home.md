@@ -20,7 +20,7 @@ Essa página te o objetivo de apresentar os resultados esperados para cada neces
 ### Gestão de Negócios (GNE)
 * GNE1. Ações de Monitoramento do Mercado: [Software com objetivo próximo ao nosso](https://partakethebread.com/)
 * GNE2. Ações de Antecipação das Necessidades dos Clientes: [Value Proposition Canvas](https://github.com/Edionay/doemais/wiki/Value-Proposition-Canvas)
-* GNE3. Evolução do Negócio Relacionado ao Software: 
+* GNE3. Evolução do Negócio Relacionado ao Software: Foi-se decidido através de reuniões entre os membros do projeto que a aplicação DoeMais não deveria possuir um preço de entrada, tornando-se assim, uma aplicação de uso gratúito e alcançando um novo grupo de possíveis consumidores
 
 ### Melhoria Contínua (MEC)
 * MEC1. Contratação, Treinamento e Incentivo aos Profissionais Qualificados: [Melhoria Contínua (MEC 1)](https://github.com/Edionay/doemais/wiki/Melhoria-Cont%C3%ADnua-(MEC)#mec1-contrata%C3%A7%C3%A3o-treinamento-e-incentivo-dos-profissionais-qualificados)
