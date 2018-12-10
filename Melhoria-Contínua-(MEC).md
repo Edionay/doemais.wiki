@@ -2,7 +2,7 @@
 
 Foi-se criado um plano de capacitação profissional para os membros da Unidade Organizacional com propostas de treinamento relacionado ao software e realização de treinamento ao longo do projeto a partir de cursos de Kotlin e Android na plataforma Udemy.
 
-O objetivo era refinar os conhecimentos da UO na nova tecnologia para assim poder aplicá-los no projeto futuramente como proposto. [Aqui](https://i.imgur.com/cSWrLCR.jpg) encontra-se o recibo do curso de Kotlin.
+O objetivo era refinar os conhecimentos da UO na nova tecnologia para assim poder aplicá-los no projeto futuramente como proposto. [Aqui](https://github.com/Edionay/doemais/blob/master/docs/reciboKotlinUdemy.jpg) encontra-se o recibo do curso de Kotlin.
 
 ## MEC.2. Disseminação do Conhecimento Relacionado ao Software:
 
