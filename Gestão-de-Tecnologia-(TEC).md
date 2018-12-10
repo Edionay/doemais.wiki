@@ -11,5 +11,6 @@ Após uma reunião com a Patrocinadora do projeto, foi decidido a adoção de um
 
 ## TEC4. Capacidade Decisória nas Tecnologias Relevantes do Software: 
 
-A UO tomou a decisão para que se fosse efetuada uma alteração nas tecnologias relevantes presentes no software em uma futura iteração da aplicação em conjunto com as necessidades levantadas pela Patrocinadora. 
-
+Foi realizada uma reunião para se decidir dois assuntos tecnológicamente relevantes para o software:
+* Foi-se discutido como seria realizada a integração do mapa ao aplicativo, sendo decidido na utilização de um aplicativo externo;
+* Foi-se decidido qual [arquitetura](https://github.com/Edionay/doemais/wiki/Arquitetura) seria utilizada na aplicação.
