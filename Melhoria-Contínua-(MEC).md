@@ -6,7 +6,7 @@ O objetivo era refinar os conhecimentos da UO na nova tecnologia para assim pode
 
 ## MEC.2. Disseminação do Conhecimento Relacionado ao Software:
 
-Informações tecnológicas e de negócios relacionadas ao software estão documentadas e podem ser encontradas no [Documento de Arquitetura](https://github.com/Edionay/doemais/wiki/Arquitetura) e no [Value Proposition Canvas](https://github.com/Edionay/doemais/wiki/Value-Proposition-Canvas) para gestão de ativos do conhecimento.
+A disseminação do conhecimento é realizada através da Wiki do repositório oficial do DoeMais, onde informações sobre todo o software podem ser encontradas
 
 ## MEC.3. Ações de Melhorias nos Processos:
 
